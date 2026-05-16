@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的博客</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" data-nav="home">✍️ 我的博客</a>
+      <nav class="nav">
+        <a href="#" class="nav-link active" data-nav="home">首页</a>
+        <a href="#" class="nav-link" data-nav="about">关于</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="切换主题">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <!-- Home page: blog list -->
+    <section id="page-home" class="page">
+      <div class="page-header">
+        <h1>最新文章</h1>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="搜索文章..." autocomplete="off">
+        </div>
+      </div>
+      <div class="featured-card">
+        <h2>🍵 东方树叶 · 茉莉花茶</h2>
+        <p>东方树叶茉莉花茶，精选上等绿茶与新鲜茉莉花经多次窨制而成。茶汤清澈明亮，花香馥郁悠长而不腻，入口清爽甘醇，回味生津。无糖配方，零卡零脂，保留茶叶最本真的清雅滋味。既可热饮细品，也可冷藏后畅饮，是夏日消暑、日常佐餐、办公提神的理想健康之选。</p>
+      </div>
+      <div class="post-grid" id="postGrid"></div>
+      <div class="empty-state hidden" id="emptyState">
+        <p>没有找到相关文章</p>
+      </div>
+    </section>
+
+    <!-- Single post page -->
+    <section id="page-post" class="page hidden">
+      <button class="back-btn" id="backBtn">← 返回首页</button>
+      <article class="post-article" id="postArticle"></article>
+    </section>
+
+    <!-- About page -->
+    <section id="page-about" class="page hidden">
+      <div class="about-card">
+        <div class="avatar">👨‍💻</div>
+        <h1>关于我</h1>
+        <p>你好！我是一名热爱技术和写作的开发者。这个博客是我记录学习心得、分享技术见解的地方。</p>
+        <div class="tags">
+          <span class="tag">JavaScript</span>
+          <span class="tag">Python</span>
+          <span class="tag">Web 开发</span>
+          <span class="tag">开源</span>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link">GitHub</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 我的博客. Powered by HTML/CSS/JS.</p>
+    </div>
+  </footer>
+
+  <script src="js/blog.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
